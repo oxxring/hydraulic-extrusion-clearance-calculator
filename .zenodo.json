@@ -1,0 +1,37 @@
+{
+  "title": "OXXRING Hydraulic O-Ring Extrusion Clearance & PTFE Backup-Ring Calculator",
+  "description": "Zero-dependency Python 3 engineering calculator for ISO 3601-2 hydraulic O-ring eccentric radial/diametral extrusion clearances, 70A/80A/90A pressure-gap envelopes, elevated-temperature derating, and single/dual PTFE anti-extrusion backup-ring selection. Maintained by OXXRING Technical Applications Team (https://oxxring.com).",
+  "upload_type": "software",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "OXXRING Technical Applications Team",
+      "affiliation": "Sichuangda Technology Limited (Hong Kong)"
+    }
+  ],
+  "keywords": [
+    "hydraulic O-ring",
+    "extrusion clearance",
+    "ISO 3601-2",
+    "PTFE backup ring",
+    "fluid power",
+    "elastomer sealing"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://oxxring.com/pages/o-ring-groove-design-calculator",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://oxxring.com/blogs/knowledge-base/hydraulic-accumulator-bladder-charge-valve-o-ring-guide",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://oxxring.com/blogs/knowledge-base/sae-jic-bspp-din-3869-hydraulic-port-o-ring-guide",
+      "relation": "isCitedBy",
+      "scheme": "url"
+    }
+  ]
+}
