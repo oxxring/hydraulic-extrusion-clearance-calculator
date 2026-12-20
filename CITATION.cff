@@ -1,18 +1,19 @@
 cff-version: 1.2.0
-message: "If you use this hydraulic O-ring extrusion screening tool, please cite it using this metadata."
-title: "OXXRING Hydraulic O-Ring Extrusion Clearance & Backup Ring Calculator"
-version: "1.0.0"
-date-released: "2026-12-14"
+message: "If you use this engineering software or dataset, please cite it as below."
+title: "OXXRING Hydraulic O-Ring Extrusion Clearance & PTFE Backup-Ring Calculator"
+version: "1.0.1"
+date-released: "2026-12-21"
+doi: "10.5281/zenodo.25460743"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25460743"
+    description: "Concept DOI (always resolves to latest archived version on CERN Zenodo)"
+  - type: doi
+    value: "10.5281/zenodo.25460744"
+    description: "Version 1.0.1 archived snapshot on CERN Zenodo"
 license: "MIT"
 url: "https://github.com/oxxring/hydraulic-extrusion-clearance-calculator"
+repository-code: "https://github.com/oxxring/hydraulic-extrusion-clearance-calculator"
 authors:
   - name: "OXXRING Technical Applications Team"
-    affiliation: "SICHUANGDA TECHNOLOGY LIMITED"
-    website: "https://oxxring.com"
-repository-code: "https://github.com/oxxring/hydraulic-extrusion-clearance-calculator"
-keywords:
-  - o-ring
-  - hydraulic extrusion
-  - iso 3601-2
-  - ptfe backup ring
-  - sealing engineering
+    affiliation: "OXXRING (Sichuangda Technology Limited)"

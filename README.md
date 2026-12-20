@@ -1,5 +1,7 @@
 # OXXRING Hydraulic O-Ring Extrusion Clearance & Backup Ring Calculator
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25460743.svg)](https://doi.org/10.5281/zenodo.25460743)
+
 Zero-dependency Python 3 tool for screening **ISO 3601-2 hydraulic O-ring extrusion clearance limits**, Shore A hardness thresholds (`70A` / `80A` / `90A`), eccentric diametral-to-radial gap worst-case stacking, and **PTFE anti-extrusion backup ring** triggers.
 
 ## Quick Usage
