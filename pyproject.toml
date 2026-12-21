@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oxxring-extrusion-calc"
+version = "1.1.0"
+description = "Zero-dependency ISO 3601-2 hydraulic O-ring extrusion clearance calculator & PTFE anti-extrusion backup-ring screener for 70A/80A/90A elastomers with eccentric side-load and thermal derating."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [
+  {name = "OXXRING Technical Applications Team", email = "support@oxxring.com"}
+]
+keywords = ["o-ring", "iso-3601", "hydraulic", "extrusion", "backup-ring", "ptfe", "gland", "sealing", "mechanical-engineering"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Manufacturing",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://oxxring.com/pages/o-ring-groove-design-calculator"
+Documentation = "https://oxxring.github.io/"
+Repository = "https://github.com/oxxring/hydraulic-extrusion-clearance-calculator"
+"CERN Zenodo DOI" = "https://doi.org/10.5281/zenodo.25460743"
+"Thermal Fill Calculator" = "https://pypi.org/project/oxxring-thermal-fill/"
+"Groove DXF Generator" = "https://pypi.org/project/oxxring-groove-dxf/"
+"Elastomer MCP Server" = "https://pypi.org/project/oxxring-elastomer-mcp/"
+
+[project.scripts]
+oxxring-extrusion-calc = "oxxring_extrusion_calc.calculator:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
